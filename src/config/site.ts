@@ -3,13 +3,13 @@ export const siteConfig = {
   title: "203 Paku Drive, Tairua - A Landmark Coastal Property",
   description:
     "A premium coastal property in Tairua, New Zealand with panoramic ocean views, architectural character, and lifestyle appeal for New Zealand, Australian, and Singaporean buyers.",
-  url: "https://203pakudrive.example",
+  url: "https://paku-drive.vercel.app",
   locale: "en_NZ",
   address: "203 Paku Drive, Tairua, New Zealand",
   email: "sales@203pakudrive.com",
   phone: "+64 00 000 0000",
   whatsapp: "https://wa.me/6500000000",
-  ogImage: "/assets/images/aerial-view-front.jpg",
+  ogImage: "/assets/images/dji-0610.jpg",
 };
 
 export const navLinks = [

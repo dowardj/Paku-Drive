@@ -27,25 +27,23 @@ Premium Next.js real estate marketing site for **203 Paku Drive, Tairua, New Zea
 
 ## Image Ingest Workflow
 
-You already placed source images in `homes co nz/`.
+Primary source folder:
+
+- `203 Paku Drive Photos/`
+  - `203 Paku/Photos/` — exteriors + interiors
+  - `203 Paku/Drone Markings/` — location-pinned aerials
+  - `203_paku_drive_tairua/` — floorplans with/without dimensions
 
 To process and optimise images:
 
-1. Put source images in `homes co nz/` (or nested folders).
+1. Add or replace images under `203 Paku Drive Photos/`.
 2. Run:
    - `npm run ingest:images`
 3. Script output:
    - Optimised files in `public/assets/images/`
    - Generated manifest in `src/data/images.generated.json`
 
-By default, ingest only includes direct images from `homes co nz/` (recommended).
-
-If you also want nested saved-page assets (e.g. `homes co nz/*_files/`), run:
-
-- `INCLUDE_SAVED_PAGE_FILES=1 npm run ingest:images` (macOS/Linux)
-- `$env:INCLUDE_SAVED_PAGE_FILES=1; npm run ingest:images` (PowerShell)
-
-The app is already wired through `src/data/images.ts` to consume `images.generated.json`.
+The app reads `images.generated.json` through `src/data/images.ts`.
 
 ## Placeholder Replacement Guide
 

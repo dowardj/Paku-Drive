@@ -4,10 +4,9 @@ import crypto from "node:crypto";
 import sharp from "sharp";
 
 const rootDir = process.cwd();
-const sourceDir = path.join(rootDir, "homes co nz");
+const sourceDir = path.join(rootDir, "203 Paku Drive Photos");
 const outputDir = path.join(rootDir, "public", "assets", "images");
 const manifestPath = path.join(rootDir, "src", "data", "images.generated.json");
-const includeSavedPageFiles = process.env.INCLUDE_SAVED_PAGE_FILES === "1";
 
 const allowedExtensions = new Set([".jpg", ".jpeg", ".png", ".webp"]);
 const widths = [640, 960, 1280, 1920];
@@ -23,13 +22,9 @@ function slugify(fileName) {
 function detectMime(buffer) {
   if (buffer.length < 12) return null;
   if (buffer[0] === 0xff && buffer[1] === 0xd8) return "image/jpeg";
-  if (
-    buffer[0] === 0x89 &&
-    buffer[1] === 0x50 &&
-    buffer[2] === 0x4e &&
-    buffer[3] === 0x47
-  )
+  if (buffer[0] === 0x89 && buffer[1] === 0x50 && buffer[2] === 0x4e && buffer[3] === 0x47) {
     return "image/png";
+  }
   if (
     buffer[0] === 0x52 &&
     buffer[1] === 0x49 &&
@@ -39,8 +34,9 @@ function detectMime(buffer) {
     buffer[9] === 0x45 &&
     buffer[10] === 0x42 &&
     buffer[11] === 0x50
-  )
+  ) {
     return "image/webp";
+  }
   return null;
 }
 
@@ -49,6 +45,27 @@ function extFromMime(mime) {
   if (mime === "image/png") return ".png";
   if (mime === "image/webp") return ".webp";
   return ".img";
+}
+
+function inferCategory(relativePath, fileName) {
+  const token = `${relativePath} ${fileName}`.toLowerCase();
+  if (token.includes("drone markings")) return "location";
+  if (token.includes("jpg-with-dim") || token.includes("jpg-without-dim") || token.includes("floor")) {
+    return "floorplan";
+  }
+  if (fileName.toLowerCase().startsWith("dji_")) return "exterior";
+  if (fileName.toLowerCase().startsWith("_dsc") || fileName.toLowerCase().startsWith("dsc")) {
+    return "interior";
+  }
+  return "exterior";
+}
+
+function titleFromSlug(slug) {
+  return slug
+    .split("-")
+    .filter(Boolean)
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(" ");
 }
 
 async function walk(dirPath) {
@@ -63,33 +80,56 @@ async function walk(dirPath) {
   return files.flat();
 }
 
-async function main() {
+async function clearOutputDir() {
+  await fs.rm(outputDir, { recursive: true, force: true });
   await fs.mkdir(outputDir, { recursive: true });
+}
+
+async function main() {
+  await clearOutputDir();
   const allFiles = await walk(sourceDir);
   const selected = [];
   const seenHashes = new Set();
+  const usedSlugs = new Set();
 
-  for (const filePath of allFiles) {
+  // Prefer clean floorplans (without dimensions) when both exist for same floor.
+  const preferred = allFiles.filter((filePath) => {
+    const relative = path.relative(sourceDir, filePath).toLowerCase();
+    // Still include with-dim; UI can choose. Keep all floorplans.
+    return true;
+  });
+
+  for (const filePath of preferred) {
     const relativePath = path.relative(sourceDir, filePath);
-    const isNested = relativePath.includes(path.sep);
-    const isSavedPageAsset = relativePath.includes("_files");
-    if ((isNested && !includeSavedPageFiles) || (isSavedPageAsset && !includeSavedPageFiles)) {
-      continue;
-    }
-
     const ext = path.extname(filePath).toLowerCase();
     const name = path.basename(filePath);
     const buffer = await fs.readFile(filePath);
     const mime = detectMime(buffer);
+
     if (!allowedExtensions.has(ext) && !mime) continue;
-    if (name.includes("schema") || name.includes("logo") || name.includes("icon")) continue;
 
     const hash = crypto.createHash("sha1").update(buffer).digest("hex");
     if (seenHashes.has(hash)) continue;
     seenHashes.add(hash);
 
+    const category = inferCategory(relativePath, name);
     const finalExt = allowedExtensions.has(ext) ? ext : extFromMime(mime);
-    const slug = slugify(name || `image-${selected.length + 1}`);
+
+    let slug = slugify(name || `image-${selected.length + 1}`);
+    // Disambiguate same filenames across folders (e.g. with-dim vs without-dim).
+    if (relativePath.toLowerCase().includes("jpg-with-dim")) {
+      slug = `${slug}-with-dim`;
+    } else if (relativePath.toLowerCase().includes("jpg-without-dim")) {
+      slug = `${slug}-without-dim`;
+    } else if (relativePath.toLowerCase().includes("drone markings")) {
+      slug = `location-${slug}`;
+    }
+
+    if (usedSlugs.has(slug)) {
+      slug = `${slug}-${selected.length + 1}`;
+    }
+    usedSlugs.add(slug);
+
     const originalTarget = path.join(outputDir, `${slug}${finalExt}`);
     await fs.writeFile(originalTarget, buffer);
 
@@ -97,20 +137,46 @@ async function main() {
     for (const width of widths) {
       const variantName = `${slug}-${width}.webp`;
       const variantPath = path.join(outputDir, variantName);
-      await sharp(buffer).resize({ width, withoutEnlargement: true }).webp({ quality: 80 }).toFile(variantPath);
+      await sharp(buffer)
+        .resize({ width, withoutEnlargement: true })
+        .webp({ quality: 80 })
+        .toFile(variantPath);
       webVariants.push(`/assets/images/${variantName}`);
     }
 
     selected.push({
       src: `/assets/images/${slug}${finalExt}`,
-      alt: slug.replace(/-/g, " "),
+      alt: titleFromSlug(slug),
+      category,
+      sourcePath: relativePath.replace(/\\/g, "/"),
       responsiveWebp: webVariants,
     });
   }
 
+  // Stable order: location, exterior, interior, floorplan (without-dim before with-dim)
+  const order = { location: 0, exterior: 1, interior: 2, floorplan: 3 };
+  selected.sort((a, b) => {
+    const catDiff = (order[a.category] ?? 9) - (order[b.category] ?? 9);
+    if (catDiff !== 0) return catDiff;
+    if (a.category === "floorplan") {
+      const aWithout = a.src.includes("without-dim") ? 0 : 1;
+      const bWithout = b.src.includes("without-dim") ? 0 : 1;
+      if (aWithout !== bWithout) return aWithout - bWithout;
+    }
+    return a.alt.localeCompare(b.alt);
+  });
+
   await fs.writeFile(manifestPath, JSON.stringify(selected, null, 2));
+  console.log(`Ingested ${selected.length} images from "${path.basename(sourceDir)}".`);
   console.log(
-    `Ingested ${selected.length} images. includeSavedPageFiles=${includeSavedPageFiles ? "1" : "0"}`,
+    Object.entries(
+      selected.reduce((acc, image) => {
+        acc[image.category] = (acc[image.category] || 0) + 1;
+        return acc;
+      }, {}),
+    )
+      .map(([key, value]) => `${key}: ${value}`)
+      .join(", "),
   );
 }
 

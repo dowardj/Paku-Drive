@@ -1,222 +1,782 @@
 [
   {
-    "src": "/assets/images/aerial-view-front-close.jpg",
-    "alt": "aerial view front close",
+    "src": "/assets/images/location-dji-0635-edit.jpg",
+    "alt": "Location Dji 0635 Edit",
+    "category": "location",
+    "sourcePath": "203 Paku/Drone Markings/DJI_0635-Edit.jpg",
     "responsiveWebp": [
-      "/assets/images/aerial-view-front-close-640.webp",
-      "/assets/images/aerial-view-front-close-960.webp",
-      "/assets/images/aerial-view-front-close-1280.webp",
-      "/assets/images/aerial-view-front-close-1920.webp"
+      "/assets/images/location-dji-0635-edit-640.webp",
+      "/assets/images/location-dji-0635-edit-960.webp",
+      "/assets/images/location-dji-0635-edit-1280.webp",
+      "/assets/images/location-dji-0635-edit-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/aerial-view-front.jpg",
-    "alt": "aerial view front",
+    "src": "/assets/images/location-dji-0645-edit.jpg",
+    "alt": "Location Dji 0645 Edit",
+    "category": "location",
+    "sourcePath": "203 Paku/Drone Markings/DJI_0645-Edit.jpg",
     "responsiveWebp": [
-      "/assets/images/aerial-view-front-640.webp",
-      "/assets/images/aerial-view-front-960.webp",
-      "/assets/images/aerial-view-front-1280.webp",
-      "/assets/images/aerial-view-front-1920.webp"
+      "/assets/images/location-dji-0645-edit-640.webp",
+      "/assets/images/location-dji-0645-edit-960.webp",
+      "/assets/images/location-dji-0645-edit-1280.webp",
+      "/assets/images/location-dji-0645-edit-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/aerial-view-left.jpg",
-    "alt": "aerial view left",
+    "src": "/assets/images/location-dji-0665-edit.jpg",
+    "alt": "Location Dji 0665 Edit",
+    "category": "location",
+    "sourcePath": "203 Paku/Drone Markings/DJI_0665-Edit.jpg",
     "responsiveWebp": [
-      "/assets/images/aerial-view-left-640.webp",
-      "/assets/images/aerial-view-left-960.webp",
-      "/assets/images/aerial-view-left-1280.webp",
-      "/assets/images/aerial-view-left-1920.webp"
+      "/assets/images/location-dji-0665-edit-640.webp",
+      "/assets/images/location-dji-0665-edit-960.webp",
+      "/assets/images/location-dji-0665-edit-1280.webp",
+      "/assets/images/location-dji-0665-edit-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/aerial-view-right-ocean-focus.jpg",
-    "alt": "aerial view right ocean focus",
+    "src": "/assets/images/location-dji-0685-edit.jpg",
+    "alt": "Location Dji 0685 Edit",
+    "category": "location",
+    "sourcePath": "203 Paku/Drone Markings/DJI_0685-Edit.jpg",
     "responsiveWebp": [
-      "/assets/images/aerial-view-right-ocean-focus-640.webp",
-      "/assets/images/aerial-view-right-ocean-focus-960.webp",
-      "/assets/images/aerial-view-right-ocean-focus-1280.webp",
-      "/assets/images/aerial-view-right-ocean-focus-1920.webp"
+      "/assets/images/location-dji-0685-edit-640.webp",
+      "/assets/images/location-dji-0685-edit-960.webp",
+      "/assets/images/location-dji-0685-edit-1280.webp",
+      "/assets/images/location-dji-0685-edit-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/aerial-view-right.jpg",
-    "alt": "aerial view right",
+    "src": "/assets/images/dji-0610.jpg",
+    "alt": "Dji 0610",
+    "category": "exterior",
+    "sourcePath": "203 Paku/Photos/DJI_0610.jpg",
     "responsiveWebp": [
-      "/assets/images/aerial-view-right-640.webp",
-      "/assets/images/aerial-view-right-960.webp",
-      "/assets/images/aerial-view-right-1280.webp",
-      "/assets/images/aerial-view-right-1920.webp"
+      "/assets/images/dji-0610-640.webp",
+      "/assets/images/dji-0610-960.webp",
+      "/assets/images/dji-0610-1280.webp",
+      "/assets/images/dji-0610-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/aerial-view.jpg",
-    "alt": "aerial view",
+    "src": "/assets/images/dji-0617.jpg",
+    "alt": "Dji 0617",
+    "category": "exterior",
+    "sourcePath": "203 Paku/Photos/DJI_0617.jpg",
     "responsiveWebp": [
-      "/assets/images/aerial-view-640.webp",
-      "/assets/images/aerial-view-960.webp",
-      "/assets/images/aerial-view-1280.webp",
-      "/assets/images/aerial-view-1920.webp"
+      "/assets/images/dji-0617-640.webp",
+      "/assets/images/dji-0617-960.webp",
+      "/assets/images/dji-0617-1280.webp",
+      "/assets/images/dji-0617-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/balcony-view.jpg",
-    "alt": "balcony view",
+    "src": "/assets/images/dji-0635.jpg",
+    "alt": "Dji 0635",
+    "category": "exterior",
+    "sourcePath": "203 Paku/Photos/DJI_0635.jpg",
     "responsiveWebp": [
-      "/assets/images/balcony-view-640.webp",
-      "/assets/images/balcony-view-960.webp",
-      "/assets/images/balcony-view-1280.webp",
-      "/assets/images/balcony-view-1920.webp"
+      "/assets/images/dji-0635-640.webp",
+      "/assets/images/dji-0635-960.webp",
+      "/assets/images/dji-0635-1280.webp",
+      "/assets/images/dji-0635-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/bathroom-2.jpg",
-    "alt": "bathroom 2",
+    "src": "/assets/images/dji-0645.jpg",
+    "alt": "Dji 0645",
+    "category": "exterior",
+    "sourcePath": "203 Paku/Photos/DJI_0645.jpg",
     "responsiveWebp": [
-      "/assets/images/bathroom-2-640.webp",
-      "/assets/images/bathroom-2-960.webp",
-      "/assets/images/bathroom-2-1280.webp",
-      "/assets/images/bathroom-2-1920.webp"
+      "/assets/images/dji-0645-640.webp",
+      "/assets/images/dji-0645-960.webp",
+      "/assets/images/dji-0645-1280.webp",
+      "/assets/images/dji-0645-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/bathroom.jpg",
-    "alt": "bathroom",
+    "src": "/assets/images/dji-0660.jpg",
+    "alt": "Dji 0660",
+    "category": "exterior",
+    "sourcePath": "203 Paku/Photos/DJI_0660.jpg",
     "responsiveWebp": [
-      "/assets/images/bathroom-640.webp",
-      "/assets/images/bathroom-960.webp",
-      "/assets/images/bathroom-1280.webp",
-      "/assets/images/bathroom-1920.webp"
+      "/assets/images/dji-0660-640.webp",
+      "/assets/images/dji-0660-960.webp",
+      "/assets/images/dji-0660-1280.webp",
+      "/assets/images/dji-0660-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/bedroom-2.jpg",
-    "alt": "bedroom 2",
+    "src": "/assets/images/dji-0665.jpg",
+    "alt": "Dji 0665",
+    "category": "exterior",
+    "sourcePath": "203 Paku/Photos/DJI_0665.jpg",
     "responsiveWebp": [
-      "/assets/images/bedroom-2-640.webp",
-      "/assets/images/bedroom-2-960.webp",
-      "/assets/images/bedroom-2-1280.webp",
-      "/assets/images/bedroom-2-1920.webp"
+      "/assets/images/dji-0665-640.webp",
+      "/assets/images/dji-0665-960.webp",
+      "/assets/images/dji-0665-1280.webp",
+      "/assets/images/dji-0665-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/composite.jpg",
-    "alt": "composite",
+    "src": "/assets/images/dji-0670.jpg",
+    "alt": "Dji 0670",
+    "category": "exterior",
+    "sourcePath": "203 Paku/Photos/DJI_0670.jpg",
     "responsiveWebp": [
-      "/assets/images/composite-640.webp",
-      "/assets/images/composite-960.webp",
-      "/assets/images/composite-1280.webp",
-      "/assets/images/composite-1920.webp"
+      "/assets/images/dji-0670-640.webp",
+      "/assets/images/dji-0670-960.webp",
+      "/assets/images/dji-0670-1280.webp",
+      "/assets/images/dji-0670-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/dining.jpg",
-    "alt": "dining",
+    "src": "/assets/images/dji-0680.jpg",
+    "alt": "Dji 0680",
+    "category": "exterior",
+    "sourcePath": "203 Paku/Photos/DJI_0680.jpg",
     "responsiveWebp": [
-      "/assets/images/dining-640.webp",
-      "/assets/images/dining-960.webp",
-      "/assets/images/dining-1280.webp",
-      "/assets/images/dining-1920.webp"
+      "/assets/images/dji-0680-640.webp",
+      "/assets/images/dji-0680-960.webp",
+      "/assets/images/dji-0680-1280.webp",
+      "/assets/images/dji-0680-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/fireplace-and-view.jpg",
-    "alt": "fireplace and view",
+    "src": "/assets/images/dji-0685.jpg",
+    "alt": "Dji 0685",
+    "category": "exterior",
+    "sourcePath": "203 Paku/Photos/DJI_0685.jpg",
     "responsiveWebp": [
-      "/assets/images/fireplace-and-view-640.webp",
-      "/assets/images/fireplace-and-view-960.webp",
-      "/assets/images/fireplace-and-view-1280.webp",
-      "/assets/images/fireplace-and-view-1920.webp"
+      "/assets/images/dji-0685-640.webp",
+      "/assets/images/dji-0685-960.webp",
+      "/assets/images/dji-0685-1280.webp",
+      "/assets/images/dji-0685-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/floor-3.png",
-    "alt": "floor 3",
+    "src": "/assets/images/dsc1624.jpg",
+    "alt": "Dsc1624",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1624.jpg",
     "responsiveWebp": [
-      "/assets/images/floor-3-640.webp",
-      "/assets/images/floor-3-960.webp",
-      "/assets/images/floor-3-1280.webp",
-      "/assets/images/floor-3-1920.webp"
+      "/assets/images/dsc1624-640.webp",
+      "/assets/images/dsc1624-960.webp",
+      "/assets/images/dsc1624-1280.webp",
+      "/assets/images/dsc1624-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/kitchen.jpg",
-    "alt": "kitchen",
+    "src": "/assets/images/dsc1630.jpg",
+    "alt": "Dsc1630",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1630.jpg",
     "responsiveWebp": [
-      "/assets/images/kitchen-640.webp",
-      "/assets/images/kitchen-960.webp",
-      "/assets/images/kitchen-1280.webp",
-      "/assets/images/kitchen-1920.webp"
+      "/assets/images/dsc1630-640.webp",
+      "/assets/images/dsc1630-960.webp",
+      "/assets/images/dsc1630-1280.webp",
+      "/assets/images/dsc1630-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/lounge.jpg",
-    "alt": "lounge",
+    "src": "/assets/images/dsc1633.jpg",
+    "alt": "Dsc1633",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1633.jpg",
     "responsiveWebp": [
-      "/assets/images/lounge-640.webp",
-      "/assets/images/lounge-960.webp",
-      "/assets/images/lounge-1280.webp",
-      "/assets/images/lounge-1920.webp"
+      "/assets/images/dsc1633-640.webp",
+      "/assets/images/dsc1633-960.webp",
+      "/assets/images/dsc1633-1280.webp",
+      "/assets/images/dsc1633-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/office-and-bed.jpg",
-    "alt": "office and bed",
+    "src": "/assets/images/dsc1642.jpg",
+    "alt": "Dsc1642",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1642.jpg",
     "responsiveWebp": [
-      "/assets/images/office-and-bed-640.webp",
-      "/assets/images/office-and-bed-960.webp",
-      "/assets/images/office-and-bed-1280.webp",
-      "/assets/images/office-and-bed-1920.webp"
+      "/assets/images/dsc1642-640.webp",
+      "/assets/images/dsc1642-960.webp",
+      "/assets/images/dsc1642-1280.webp",
+      "/assets/images/dsc1642-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/office-space-2.jpg",
-    "alt": "office space 2",
+    "src": "/assets/images/dsc1648.jpg",
+    "alt": "Dsc1648",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1648.jpg",
     "responsiveWebp": [
-      "/assets/images/office-space-2-640.webp",
-      "/assets/images/office-space-2-960.webp",
-      "/assets/images/office-space-2-1280.webp",
-      "/assets/images/office-space-2-1920.webp"
+      "/assets/images/dsc1648-640.webp",
+      "/assets/images/dsc1648-960.webp",
+      "/assets/images/dsc1648-1280.webp",
+      "/assets/images/dsc1648-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/office-space.jpg",
-    "alt": "office space",
+    "src": "/assets/images/dsc1651.jpg",
+    "alt": "Dsc1651",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1651.jpg",
     "responsiveWebp": [
-      "/assets/images/office-space-640.webp",
-      "/assets/images/office-space-960.webp",
-      "/assets/images/office-space-1280.webp",
-      "/assets/images/office-space-1920.webp"
+      "/assets/images/dsc1651-640.webp",
+      "/assets/images/dsc1651-960.webp",
+      "/assets/images/dsc1651-1280.webp",
+      "/assets/images/dsc1651-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/spare-room.jpg",
-    "alt": "spare room",
+    "src": "/assets/images/dsc1654-edit.jpg",
+    "alt": "Dsc1654 Edit",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1654-Edit.jpg",
     "responsiveWebp": [
-      "/assets/images/spare-room-640.webp",
-      "/assets/images/spare-room-960.webp",
-      "/assets/images/spare-room-1280.webp",
-      "/assets/images/spare-room-1920.webp"
+      "/assets/images/dsc1654-edit-640.webp",
+      "/assets/images/dsc1654-edit-960.webp",
+      "/assets/images/dsc1654-edit-1280.webp",
+      "/assets/images/dsc1654-edit-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/sun-room.jpg",
-    "alt": "sun room",
+    "src": "/assets/images/dsc1655.jpg",
+    "alt": "Dsc1655",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1655.jpg",
     "responsiveWebp": [
-      "/assets/images/sun-room-640.webp",
-      "/assets/images/sun-room-960.webp",
-      "/assets/images/sun-room-1280.webp",
-      "/assets/images/sun-room-1920.webp"
+      "/assets/images/dsc1655-640.webp",
+      "/assets/images/dsc1655-960.webp",
+      "/assets/images/dsc1655-1280.webp",
+      "/assets/images/dsc1655-1920.webp"
     ]
   },
   {
-    "src": "/assets/images/sunroom-view.jpg",
-    "alt": "sunroom view",
+    "src": "/assets/images/dsc1660.jpg",
+    "alt": "Dsc1660",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1660.jpg",
     "responsiveWebp": [
-      "/assets/images/sunroom-view-640.webp",
-      "/assets/images/sunroom-view-960.webp",
-      "/assets/images/sunroom-view-1280.webp",
-      "/assets/images/sunroom-view-1920.webp"
+      "/assets/images/dsc1660-640.webp",
+      "/assets/images/dsc1660-960.webp",
+      "/assets/images/dsc1660-1280.webp",
+      "/assets/images/dsc1660-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1666.jpg",
+    "alt": "Dsc1666",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1666.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1666-640.webp",
+      "/assets/images/dsc1666-960.webp",
+      "/assets/images/dsc1666-1280.webp",
+      "/assets/images/dsc1666-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1669.jpg",
+    "alt": "Dsc1669",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1669.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1669-640.webp",
+      "/assets/images/dsc1669-960.webp",
+      "/assets/images/dsc1669-1280.webp",
+      "/assets/images/dsc1669-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1672.jpg",
+    "alt": "Dsc1672",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1672.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1672-640.webp",
+      "/assets/images/dsc1672-960.webp",
+      "/assets/images/dsc1672-1280.webp",
+      "/assets/images/dsc1672-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1675.jpg",
+    "alt": "Dsc1675",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1675.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1675-640.webp",
+      "/assets/images/dsc1675-960.webp",
+      "/assets/images/dsc1675-1280.webp",
+      "/assets/images/dsc1675-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1678.jpg",
+    "alt": "Dsc1678",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1678.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1678-640.webp",
+      "/assets/images/dsc1678-960.webp",
+      "/assets/images/dsc1678-1280.webp",
+      "/assets/images/dsc1678-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1684.jpg",
+    "alt": "Dsc1684",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1684.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1684-640.webp",
+      "/assets/images/dsc1684-960.webp",
+      "/assets/images/dsc1684-1280.webp",
+      "/assets/images/dsc1684-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1687.jpg",
+    "alt": "Dsc1687",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1687.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1687-640.webp",
+      "/assets/images/dsc1687-960.webp",
+      "/assets/images/dsc1687-1280.webp",
+      "/assets/images/dsc1687-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1690.jpg",
+    "alt": "Dsc1690",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1690.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1690-640.webp",
+      "/assets/images/dsc1690-960.webp",
+      "/assets/images/dsc1690-1280.webp",
+      "/assets/images/dsc1690-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1693.jpg",
+    "alt": "Dsc1693",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1693.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1693-640.webp",
+      "/assets/images/dsc1693-960.webp",
+      "/assets/images/dsc1693-1280.webp",
+      "/assets/images/dsc1693-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1694.jpg",
+    "alt": "Dsc1694",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1694.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1694-640.webp",
+      "/assets/images/dsc1694-960.webp",
+      "/assets/images/dsc1694-1280.webp",
+      "/assets/images/dsc1694-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1702.jpg",
+    "alt": "Dsc1702",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1702.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1702-640.webp",
+      "/assets/images/dsc1702-960.webp",
+      "/assets/images/dsc1702-1280.webp",
+      "/assets/images/dsc1702-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1705.jpg",
+    "alt": "Dsc1705",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1705.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1705-640.webp",
+      "/assets/images/dsc1705-960.webp",
+      "/assets/images/dsc1705-1280.webp",
+      "/assets/images/dsc1705-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1706.jpg",
+    "alt": "Dsc1706",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1706.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1706-640.webp",
+      "/assets/images/dsc1706-960.webp",
+      "/assets/images/dsc1706-1280.webp",
+      "/assets/images/dsc1706-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1711.jpg",
+    "alt": "Dsc1711",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1711.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1711-640.webp",
+      "/assets/images/dsc1711-960.webp",
+      "/assets/images/dsc1711-1280.webp",
+      "/assets/images/dsc1711-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1720.jpg",
+    "alt": "Dsc1720",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1720.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1720-640.webp",
+      "/assets/images/dsc1720-960.webp",
+      "/assets/images/dsc1720-1280.webp",
+      "/assets/images/dsc1720-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1723.jpg",
+    "alt": "Dsc1723",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1723.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1723-640.webp",
+      "/assets/images/dsc1723-960.webp",
+      "/assets/images/dsc1723-1280.webp",
+      "/assets/images/dsc1723-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1726.jpg",
+    "alt": "Dsc1726",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1726.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1726-640.webp",
+      "/assets/images/dsc1726-960.webp",
+      "/assets/images/dsc1726-1280.webp",
+      "/assets/images/dsc1726-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1732.jpg",
+    "alt": "Dsc1732",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1732.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1732-640.webp",
+      "/assets/images/dsc1732-960.webp",
+      "/assets/images/dsc1732-1280.webp",
+      "/assets/images/dsc1732-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1735.jpg",
+    "alt": "Dsc1735",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1735.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1735-640.webp",
+      "/assets/images/dsc1735-960.webp",
+      "/assets/images/dsc1735-1280.webp",
+      "/assets/images/dsc1735-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1738.jpg",
+    "alt": "Dsc1738",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1738.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1738-640.webp",
+      "/assets/images/dsc1738-960.webp",
+      "/assets/images/dsc1738-1280.webp",
+      "/assets/images/dsc1738-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1741.jpg",
+    "alt": "Dsc1741",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1741.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1741-640.webp",
+      "/assets/images/dsc1741-960.webp",
+      "/assets/images/dsc1741-1280.webp",
+      "/assets/images/dsc1741-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1744.jpg",
+    "alt": "Dsc1744",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1744.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1744-640.webp",
+      "/assets/images/dsc1744-960.webp",
+      "/assets/images/dsc1744-1280.webp",
+      "/assets/images/dsc1744-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1747.jpg",
+    "alt": "Dsc1747",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1747.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1747-640.webp",
+      "/assets/images/dsc1747-960.webp",
+      "/assets/images/dsc1747-1280.webp",
+      "/assets/images/dsc1747-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1751.jpg",
+    "alt": "Dsc1751",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1751.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1751-640.webp",
+      "/assets/images/dsc1751-960.webp",
+      "/assets/images/dsc1751-1280.webp",
+      "/assets/images/dsc1751-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1756.jpg",
+    "alt": "Dsc1756",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1756.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1756-640.webp",
+      "/assets/images/dsc1756-960.webp",
+      "/assets/images/dsc1756-1280.webp",
+      "/assets/images/dsc1756-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1759.jpg",
+    "alt": "Dsc1759",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1759.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1759-640.webp",
+      "/assets/images/dsc1759-960.webp",
+      "/assets/images/dsc1759-1280.webp",
+      "/assets/images/dsc1759-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1762.jpg",
+    "alt": "Dsc1762",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1762.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1762-640.webp",
+      "/assets/images/dsc1762-960.webp",
+      "/assets/images/dsc1762-1280.webp",
+      "/assets/images/dsc1762-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1763.jpg",
+    "alt": "Dsc1763",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1763.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1763-640.webp",
+      "/assets/images/dsc1763-960.webp",
+      "/assets/images/dsc1763-1280.webp",
+      "/assets/images/dsc1763-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1766.jpg",
+    "alt": "Dsc1766",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1766.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1766-640.webp",
+      "/assets/images/dsc1766-960.webp",
+      "/assets/images/dsc1766-1280.webp",
+      "/assets/images/dsc1766-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1769.jpg",
+    "alt": "Dsc1769",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1769.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1769-640.webp",
+      "/assets/images/dsc1769-960.webp",
+      "/assets/images/dsc1769-1280.webp",
+      "/assets/images/dsc1769-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1774.jpg",
+    "alt": "Dsc1774",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1774.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1774-640.webp",
+      "/assets/images/dsc1774-960.webp",
+      "/assets/images/dsc1774-1280.webp",
+      "/assets/images/dsc1774-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1781.jpg",
+    "alt": "Dsc1781",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1781.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1781-640.webp",
+      "/assets/images/dsc1781-960.webp",
+      "/assets/images/dsc1781-1280.webp",
+      "/assets/images/dsc1781-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/dsc1787.jpg",
+    "alt": "Dsc1787",
+    "category": "interior",
+    "sourcePath": "203 Paku/Photos/_DSC1787.jpg",
+    "responsiveWebp": [
+      "/assets/images/dsc1787-640.webp",
+      "/assets/images/dsc1787-960.webp",
+      "/assets/images/dsc1787-1280.webp",
+      "/assets/images/dsc1787-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/1st-floor-203-paku-drive-tairua-without-dim-without-dim.jpg",
+    "alt": "1st Floor 203 Paku Drive Tairua Without Dim Without Dim",
+    "category": "floorplan",
+    "sourcePath": "203_paku_drive_tairua/jpg-without-dim/1st_floor_203_paku_drive_tairua_without_dim.jpg",
+    "responsiveWebp": [
+      "/assets/images/1st-floor-203-paku-drive-tairua-without-dim-without-dim-640.webp",
+      "/assets/images/1st-floor-203-paku-drive-tairua-without-dim-without-dim-960.webp",
+      "/assets/images/1st-floor-203-paku-drive-tairua-without-dim-without-dim-1280.webp",
+      "/assets/images/1st-floor-203-paku-drive-tairua-without-dim-without-dim-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/2nd-floor-203-paku-drive-tairua-without-dim-without-dim.jpg",
+    "alt": "2nd Floor 203 Paku Drive Tairua Without Dim Without Dim",
+    "category": "floorplan",
+    "sourcePath": "203_paku_drive_tairua/jpg-without-dim/2nd_floor_203_paku_drive_tairua_without_dim.jpg",
+    "responsiveWebp": [
+      "/assets/images/2nd-floor-203-paku-drive-tairua-without-dim-without-dim-640.webp",
+      "/assets/images/2nd-floor-203-paku-drive-tairua-without-dim-without-dim-960.webp",
+      "/assets/images/2nd-floor-203-paku-drive-tairua-without-dim-without-dim-1280.webp",
+      "/assets/images/2nd-floor-203-paku-drive-tairua-without-dim-without-dim-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/3rd-floor-203-paku-drive-tairua-without-dim-without-dim.jpg",
+    "alt": "3rd Floor 203 Paku Drive Tairua Without Dim Without Dim",
+    "category": "floorplan",
+    "sourcePath": "203_paku_drive_tairua/jpg-without-dim/3rd_floor_203_paku_drive_tairua_without_dim.jpg",
+    "responsiveWebp": [
+      "/assets/images/3rd-floor-203-paku-drive-tairua-without-dim-without-dim-640.webp",
+      "/assets/images/3rd-floor-203-paku-drive-tairua-without-dim-without-dim-960.webp",
+      "/assets/images/3rd-floor-203-paku-drive-tairua-without-dim-without-dim-1280.webp",
+      "/assets/images/3rd-floor-203-paku-drive-tairua-without-dim-without-dim-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/4th-floor-203-paku-drive-tairua-without-dim-without-dim.jpg",
+    "alt": "4th Floor 203 Paku Drive Tairua Without Dim Without Dim",
+    "category": "floorplan",
+    "sourcePath": "203_paku_drive_tairua/jpg-without-dim/4th_floor_203_paku_drive_tairua_without_dim.jpg",
+    "responsiveWebp": [
+      "/assets/images/4th-floor-203-paku-drive-tairua-without-dim-without-dim-640.webp",
+      "/assets/images/4th-floor-203-paku-drive-tairua-without-dim-without-dim-960.webp",
+      "/assets/images/4th-floor-203-paku-drive-tairua-without-dim-without-dim-1280.webp",
+      "/assets/images/4th-floor-203-paku-drive-tairua-without-dim-without-dim-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/all-floors-203-paku-drive-tairua-without-dim-without-dim.jpg",
+    "alt": "All Floors 203 Paku Drive Tairua Without Dim Without Dim",
+    "category": "floorplan",
+    "sourcePath": "203_paku_drive_tairua/jpg-without-dim/all_floors_203_paku_drive_tairua_without_dim.jpg",
+    "responsiveWebp": [
+      "/assets/images/all-floors-203-paku-drive-tairua-without-dim-without-dim-640.webp",
+      "/assets/images/all-floors-203-paku-drive-tairua-without-dim-without-dim-960.webp",
+      "/assets/images/all-floors-203-paku-drive-tairua-without-dim-without-dim-1280.webp",
+      "/assets/images/all-floors-203-paku-drive-tairua-without-dim-without-dim-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/1st-floor-203-paku-drive-tairua-with-dim-with-dim.jpg",
+    "alt": "1st Floor 203 Paku Drive Tairua With Dim With Dim",
+    "category": "floorplan",
+    "sourcePath": "203_paku_drive_tairua/jpg-with-dim/1st_floor_203_paku_drive_tairua_with_dim.jpg",
+    "responsiveWebp": [
+      "/assets/images/1st-floor-203-paku-drive-tairua-with-dim-with-dim-640.webp",
+      "/assets/images/1st-floor-203-paku-drive-tairua-with-dim-with-dim-960.webp",
+      "/assets/images/1st-floor-203-paku-drive-tairua-with-dim-with-dim-1280.webp",
+      "/assets/images/1st-floor-203-paku-drive-tairua-with-dim-with-dim-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/2nd-floor-203-paku-drive-tairua-with-dim-with-dim.jpg",
+    "alt": "2nd Floor 203 Paku Drive Tairua With Dim With Dim",
+    "category": "floorplan",
+    "sourcePath": "203_paku_drive_tairua/jpg-with-dim/2nd_floor_203_paku_drive_tairua_with_dim.jpg",
+    "responsiveWebp": [
+      "/assets/images/2nd-floor-203-paku-drive-tairua-with-dim-with-dim-640.webp",
+      "/assets/images/2nd-floor-203-paku-drive-tairua-with-dim-with-dim-960.webp",
+      "/assets/images/2nd-floor-203-paku-drive-tairua-with-dim-with-dim-1280.webp",
+      "/assets/images/2nd-floor-203-paku-drive-tairua-with-dim-with-dim-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/3rd-floor-203-paku-drive-tairua-with-dim-with-dim.jpg",
+    "alt": "3rd Floor 203 Paku Drive Tairua With Dim With Dim",
+    "category": "floorplan",
+    "sourcePath": "203_paku_drive_tairua/jpg-with-dim/3rd_floor_203_paku_drive_tairua_with_dim.jpg",
+    "responsiveWebp": [
+      "/assets/images/3rd-floor-203-paku-drive-tairua-with-dim-with-dim-640.webp",
+      "/assets/images/3rd-floor-203-paku-drive-tairua-with-dim-with-dim-960.webp",
+      "/assets/images/3rd-floor-203-paku-drive-tairua-with-dim-with-dim-1280.webp",
+      "/assets/images/3rd-floor-203-paku-drive-tairua-with-dim-with-dim-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/4th-floor-203-paku-drive-tairua-with-dim-with-dim.jpg",
+    "alt": "4th Floor 203 Paku Drive Tairua With Dim With Dim",
+    "category": "floorplan",
+    "sourcePath": "203_paku_drive_tairua/jpg-with-dim/4th_floor_203_paku_drive_tairua_with_dim.jpg",
+    "responsiveWebp": [
+      "/assets/images/4th-floor-203-paku-drive-tairua-with-dim-with-dim-640.webp",
+      "/assets/images/4th-floor-203-paku-drive-tairua-with-dim-with-dim-960.webp",
+      "/assets/images/4th-floor-203-paku-drive-tairua-with-dim-with-dim-1280.webp",
+      "/assets/images/4th-floor-203-paku-drive-tairua-with-dim-with-dim-1920.webp"
+    ]
+  },
+  {
+    "src": "/assets/images/all-floors-203-paku-drive-tairua-with-dim-with-dim.jpg",
+    "alt": "All Floors 203 Paku Drive Tairua With Dim With Dim",
+    "category": "floorplan",
+    "sourcePath": "203_paku_drive_tairua/jpg-with-dim/all_floors_203_paku_drive_tairua_with_dim.jpg",
+    "responsiveWebp": [
+      "/assets/images/all-floors-203-paku-drive-tairua-with-dim-with-dim-640.webp",
+      "/assets/images/all-floors-203-paku-drive-tairua-with-dim-with-dim-960.webp",
+      "/assets/images/all-floors-203-paku-drive-tairua-with-dim-with-dim-1280.webp",
+      "/assets/images/all-floors-203-paku-drive-tairua-with-dim-with-dim-1920.webp"
     ]
   }
 ]

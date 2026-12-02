@@ -12,12 +12,21 @@ export function HeroCarousel({ images }: HeroCarouselProps) {
   const [activeIndex, setActiveIndex] = useState(0);
 
   useEffect(() => {
+    if (images.length <= 1) return;
     const timer = window.setInterval(() => {
       setActiveIndex((current) => (current + 1) % images.length);
     }, 5000);
 
     return () => window.clearInterval(timer);
   }, [images.length]);
+
+  if (images.length === 0) {
+    return (
+      <div className="relative flex min-h-[68vh] items-center justify-center overflow-hidden rounded-3xl border border-white/20 bg-ink">
+        <p className="text-sm text-sand/70">Hero images will appear after ingest.</p>
+      </div>
+    );
+  }
 
   return (
     <div className="relative min-h-[68vh] overflow-hidden rounded-3xl border border-white/20 bg-ink">
