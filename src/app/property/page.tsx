@@ -20,22 +20,49 @@ export default function PropertyPage() {
           <p className="max-w-3xl text-ink/75">{propertyDetails.tagline}</p>
         </div>
 
-        <div className="grid gap-6 rounded-2xl border border-black/10 bg-white p-6 shadow-soft md:grid-cols-4">
+        <div className="rounded-2xl border border-black/10 bg-ink p-6 text-sand shadow-soft md:flex md:items-end md:justify-between">
+          <div>
+            <p className="text-xs uppercase tracking-[0.15em] text-mist">Asking Price</p>
+            <p className="mt-2 text-3xl font-semibold md:text-4xl">{propertyDetails.askingPrice}</p>
+          </div>
+          <p className="mt-3 text-sm text-sand/70 md:mt-0">{propertyDetails.askingPriceNote}</p>
+        </div>
+
+        <div className="grid gap-6 rounded-2xl border border-black/10 bg-white p-6 shadow-soft sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <p className="text-xs uppercase tracking-[0.15em] text-ink/50">Floor Area</p>
             <p className="mt-2 text-lg font-semibold text-ink">{propertyDetails.floorArea}</p>
-          </div>
-          <div>
-            <p className="text-xs uppercase tracking-[0.15em] text-ink/50">Levels</p>
-            <p className="mt-2 text-lg font-semibold text-ink">{propertyDetails.levels}</p>
           </div>
           <div>
             <p className="text-xs uppercase tracking-[0.15em] text-ink/50">Land Size</p>
             <p className="mt-2 text-lg font-semibold text-ink">{propertyDetails.landSize}</p>
           </div>
           <div>
-            <p className="text-xs uppercase tracking-[0.15em] text-ink/50">Note</p>
-            <p className="mt-2 text-lg font-semibold text-ink">Plans indicative</p>
+            <p className="text-xs uppercase tracking-[0.15em] text-ink/50">Bedrooms</p>
+            <p className="mt-2 text-lg font-semibold text-ink">{propertyDetails.bedrooms}</p>
+          </div>
+          <div>
+            <p className="text-xs uppercase tracking-[0.15em] text-ink/50">Bathrooms</p>
+            <p className="mt-2 text-lg font-semibold text-ink">{propertyDetails.bathrooms}</p>
+          </div>
+        </div>
+
+        <div className="grid gap-6 rounded-2xl border border-black/10 bg-white p-6 shadow-soft sm:grid-cols-2 lg:grid-cols-4">
+          <div>
+            <p className="text-xs uppercase tracking-[0.15em] text-ink/50">Living Areas</p>
+            <p className="mt-2 text-lg font-semibold text-ink">{propertyDetails.livingAreas}</p>
+          </div>
+          <div>
+            <p className="text-xs uppercase tracking-[0.15em] text-ink/50">Garage</p>
+            <p className="mt-2 text-lg font-semibold text-ink">{propertyDetails.garage}</p>
+          </div>
+          <div>
+            <p className="text-xs uppercase tracking-[0.15em] text-ink/50">Off-street</p>
+            <p className="mt-2 text-lg font-semibold text-ink">{propertyDetails.offStreetParking}</p>
+          </div>
+          <div>
+            <p className="text-xs uppercase tracking-[0.15em] text-ink/50">Zoning</p>
+            <p className="mt-2 text-lg font-semibold text-ink">{propertyDetails.zoning}</p>
           </div>
         </div>
 
@@ -49,17 +76,41 @@ export default function PropertyPage() {
             </ul>
           </article>
           <article className="rounded-2xl border border-black/10 bg-white p-6 shadow-soft">
-            <h2 className="text-2xl text-ink">Architectural Notes</h2>
-            <p className="mt-4 text-ink/80">{propertyDetails.architecturalNotes}</p>
-            <ul className="mt-4 space-y-2 text-sm text-ink/75">
-              {propertyDetails.floorBreakdown.map((floor) => (
-                <li key={floor.label}>
-                  <span className="font-semibold text-ink">{floor.label}:</span> {floor.detail}
-                </li>
-              ))}
+            <h2 className="text-2xl text-ink">Title & Valuation Notes</h2>
+            <ul className="mt-4 space-y-2 text-sm text-ink/80">
+              <li>
+                <span className="font-semibold text-ink">Legal description:</span> {propertyDetails.legalDescription}
+              </li>
+              <li>
+                <span className="font-semibold text-ink">Record of title:</span> {propertyDetails.recordOfTitle}
+              </li>
+              <li>
+                <span className="font-semibold text-ink">Land use:</span> {propertyDetails.landUse}
+              </li>
+              <li>
+                <span className="font-semibold text-ink">Rating valuation:</span> {propertyDetails.ratingValuation}
+              </li>
+              <li>
+                <span className="font-semibold text-ink">Last sale:</span> {propertyDetails.lastSale}
+              </li>
             </ul>
+            <p className="mt-4 text-ink/80">{propertyDetails.architecturalNotes}</p>
           </article>
         </div>
+
+        <article className="rounded-2xl border border-black/10 bg-white p-6 shadow-soft">
+          <h2 className="text-2xl text-ink">Indicative Level Breakdown</h2>
+          <p className="mt-2 text-sm text-ink/70">
+            Room-level areas below are from Cubicasa-style plans and may not total the agency-listed 326 m² floor area.
+          </p>
+          <ul className="mt-4 space-y-2 text-sm text-ink/75">
+            {propertyDetails.floorBreakdown.map((floor) => (
+              <li key={floor.label}>
+                <span className="font-semibold text-ink">{floor.label}:</span> {floor.detail}
+              </li>
+            ))}
+          </ul>
+        </article>
 
         <FloorplanGallery images={cleanFloorplanImages} />
 
