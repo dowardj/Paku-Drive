@@ -7,7 +7,6 @@ Premium Next.js real estate marketing site for **203 Paku Drive, Tairua, New Zea
 - Next.js (App Router) + TypeScript
 - Tailwind CSS
 - SEO metadata + OpenGraph + sitemap + robots
-- Local image ingest script for `homes co nz/`
 
 ## Folder Structure
 

@@ -24,6 +24,10 @@ export const metadata: Metadata = {
     template: "%s | 203 Paku Drive",
   },
   description: siteConfig.description,
+  robots: {
+    index: false,
+    follow: false,
+  },
   openGraph: {
     title: siteConfig.title,
     description: siteConfig.description,
